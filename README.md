@@ -97,12 +97,6 @@ energy consumption trends from 1990 to 2022.
 
 **Focus:** Data Analytics, Power BI, Data Visualization
 
-### Nashik Yatra
-A digital tourism assistance project designed to simplify 
-travel planning and access to essential services.
-
-**Focus:** Application Development, Real-World Problem Solving
-
 ---
 
 ## 💼 Internship Experience
